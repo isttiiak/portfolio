@@ -3,13 +3,14 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { AnimatePresence, motion, useReducedMotion, type Variants } from "framer-motion";
 import { Magnetic } from "@/components/fx/Magnetic";
-import { ChevronDownIcon, DownloadIcon } from "@/components/ui/icons";
+import { ArrowUpRightIcon, ChevronDownIcon, DownloadIcon } from "@/components/ui/icons";
 import { site } from "@/lib/data/site";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 /**
- * "CV" button that drops down the Professional and Academic CV downloads.
+ * "CV" button that drops down the CV PDFs (Professional, Academic, Europass);
+ * each opens in a new tab, where the browser's viewer offers the download.
  * desktop: floating panel under the navbar button.
  * mobile:  inline accordion inside the fullscreen menu.
  */
@@ -136,7 +137,7 @@ export function CvMenu({ variant = "desktop" }: { variant?: "desktop" | "mobile"
           <motion.div
             id={menuId}
             role="menu"
-            aria-label="Download CV"
+            aria-label="CV versions"
             onKeyDown={onMenuKey}
             variants={panel}
             initial="hidden"
@@ -178,7 +179,8 @@ export function CvMenu({ variant = "desktop" }: { variant?: "desktop" | "mobile"
                   variants={item}
                   role="menuitem"
                   href={cv.href}
-                  download={cv.filename}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
                   className={`group relative flex items-center gap-3 rounded-lg transition-colors hover:bg-ember/10 focus-visible:bg-ember/10 ${
                     mobile ? "border border-line px-4 py-3" : "px-3 py-3"
@@ -193,11 +195,12 @@ export function CvMenu({ variant = "desktop" }: { variant?: "desktop" | "mobile"
                     </span>
                     <span className="block truncate font-mono text-[11px] text-stone">{cv.detail}</span>
                   </span>
-                  <DownloadIcon
+                  <ArrowUpRightIcon
                     width={16}
                     height={16}
-                    className="shrink-0 text-smoke transition-all duration-300 group-hover:translate-y-0.5 group-hover:text-ember"
+                    className="shrink-0 text-smoke transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ember"
                   />
+                  <span className="sr-only">(opens PDF in a new tab)</span>
                 </motion.a>
               ))}
             </div>

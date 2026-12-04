@@ -24,7 +24,7 @@ Full-stack products, end-to-end ML pipelines, and the case studies behind them.
 | **Journey** | Education, certification and volunteering on a timeline that draws itself as you scroll |
 | **Open source** | A live GitHub contribution calendar |
 | **Blog** | Long-form notes written in MDX |
-| **CV** | A dropdown with two downloads: a Professional CV and a European-style Academic CV, both typeset in LaTeX |
+| **CV** | A dropdown with three CVs (Professional, Academic and Europass), all typeset in LaTeX and opened in the browser's PDF viewer |
 
 ### Projects featured
 

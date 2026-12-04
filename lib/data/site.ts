@@ -14,21 +14,25 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/isttiiak",
   telegram: "https://t.me/iscoffey",
   telegramHandle: "@iscoffey",
-  // CV menu in the navbar (built from cv/ with `make`; see docs/EDITING.md)
+  // CV menu in the navbar: each PDF opens in a new tab (built from cv/; see docs/EDITING.md)
   cv: [
     {
       id: "professional",
       label: "Professional",
       detail: "Industry CV · ATS-friendly",
       href: "/istiak-islam-cv-professional.pdf",
-      filename: "Istiak-Islam-CV-Professional.pdf",
     },
     {
       id: "academic",
       label: "Academic",
       detail: "For study & research",
       href: "/istiak-islam-cv-academic.pdf",
-      filename: "Istiak-Islam-CV-Academic.pdf",
+    },
+    {
+      id: "europass",
+      label: "Europass",
+      detail: "Official EU CV format",
+      href: "/istiak-islam-cv-europass.pdf",
     },
   ],
   // Fallback only: the live count is fetched from GitHub daily (lib/github.ts)
