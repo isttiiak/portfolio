@@ -24,7 +24,7 @@ Full-stack products, end-to-end ML pipelines, and the case studies behind them.
 | **Journey** | Education, certification and volunteering on a timeline that draws itself as you scroll |
 | **Open source** | A live GitHub contribution calendar |
 | **Blog** | Long-form notes written in MDX |
-| **Resume** | A LaTeX CV that compiles straight into the site's download button |
+| **CV** | A dropdown with two downloads: a Professional CV and a European-style Academic CV, both typeset in LaTeX |
 
 ### Projects featured
 
@@ -41,7 +41,7 @@ Full-stack products, end-to-end ML pipelines, and the case studies behind them.
 | Styling | Tailwind CSS v4 with a custom warm design-token theme |
 | Motion | Framer Motion · GSAP + ScrollTrigger · Lenis smooth scroll · a hand-written canvas particle system |
 | Content | MDX (`next-mdx-remote`, `gray-matter`, `remark-gfm`) for case studies and posts |
-| CV | LaTeX, built with `make` into both PDF versions and the site's resume file |
+| CV | LaTeX, built with `make` into the PDFs behind the site's CV menu |
 | Services | Web3Forms (contact form) · GA4 (optional) · Vercel hosting |
 
 ## Engineering notes

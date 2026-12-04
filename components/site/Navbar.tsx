@@ -3,9 +3,8 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { Magnetic } from "@/components/fx/Magnetic";
-import { DownloadIcon, MenuIcon, XIcon } from "@/components/ui/icons";
-import { site } from "@/lib/data/site";
+import { CvMenu } from "@/components/site/CvMenu";
+import { MenuIcon, XIcon } from "@/components/ui/icons";
 
 const links = [
   { href: "/#about", label: "about" },
@@ -58,17 +57,7 @@ export function Navbar() {
               <span className="block h-px max-w-0 bg-ember transition-all duration-300 group-hover:max-w-full" />
             </Link>
           ))}
-          <Magnetic strength={0.25}>
-            <a
-              href={site.resume}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 rounded-lg border border-ember/60 px-4 py-2 font-mono text-[13px] text-amber transition-colors hover:bg-ember/10"
-            >
-              <DownloadIcon width={14} height={14} />
-              resume
-            </a>
-          </Magnetic>
+          <CvMenu />
         </div>
 
         <button
@@ -91,7 +80,7 @@ export function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-[210] flex flex-col bg-coal lg:hidden"
+            className="fixed inset-0 z-[210] flex flex-col overflow-y-auto bg-coal lg:hidden"
           >
             <div className="flex items-center justify-between px-6 py-4">
               <span className="font-mono text-sm text-ember">~/istiak</span>
@@ -99,7 +88,7 @@ export function Navbar() {
                 <XIcon width={24} height={24} />
               </button>
             </div>
-            <div className="flex flex-1 flex-col items-start justify-center gap-6 px-8">
+            <div className="flex flex-1 flex-col items-start justify-center gap-6 px-8 pb-10">
               {links.map((link, i) => (
                 <motion.div
                   key={link.href}
@@ -117,18 +106,14 @@ export function Navbar() {
                   </Link>
                 </motion.div>
               ))}
-              <motion.a
+              <motion.div
                 initial={{ opacity: 0, x: -24 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.08 + links.length * 0.06 }}
-                href={site.resume}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 flex items-center gap-2 rounded-lg border border-ember/60 px-6 py-3 font-mono text-base text-amber"
+                className="w-full max-w-xs"
               >
-                <DownloadIcon width={16} height={16} />
-                resume
-              </motion.a>
+                <CvMenu variant="mobile" />
+              </motion.div>
             </div>
           </motion.div>
         )}

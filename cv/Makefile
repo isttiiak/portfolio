@@ -12,11 +12,11 @@ build/istiak-islam-cv-photo.pdf: istiak-islam-cv-photo.tex src/body.tex photo/is
 	$(PDFLATEX) istiak-islam-cv-photo.tex
 	$(PDFLATEX) istiak-islam-cv-photo.tex
 
-# Final PDFs live in cv/ root; no-photo version also becomes the site resume
+# Final PDFs live in cv/ root; no-photo version also becomes the site's Professional CV
 copy:
 	cp build/istiak-islam-cv.pdf istiak-islam-cv.pdf
 	cp build/istiak-islam-cv-photo.pdf istiak-islam-cv-photo.pdf
-	cp build/istiak-islam-cv.pdf ../public/istiak-islam-resume.pdf
+	cp build/istiak-islam-cv.pdf ../public/istiak-islam-cv-professional.pdf
 
 clean:
 	rm -rf build

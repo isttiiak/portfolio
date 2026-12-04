@@ -20,7 +20,8 @@ Run `npm run build` before pushing structural changes: MDX frontmatter typos sur
 | Skills grid and marquee | `lib/data/skills.ts` |
 | A case study | `content/projects/<slug>.mdx` |
 | A blog post | `content/blog/<slug>.mdx` |
-| CV (both versions + the site's resume) | `cv/src/body.tex`, then `make` in `cv/` |
+| Professional CV (both versions + the site's download) | `cv/src/body.tex`, then `make` in `cv/` |
+| CV menu entries (labels, file names) | `cv` in `lib/data/site.ts` |
 
 ## Add a project
 
@@ -102,7 +103,12 @@ Edit **only** `cv/src/body.tex`; the two `.tex` wrappers just switch the photo o
 cd cv && make
 ```
 
-`make` builds both PDFs into `cv/` and copies the no-photo version to `public/istiak-islam-resume.pdf`.
+`make` builds both PDFs into `cv/` and copies the no-photo version to
+`public/istiak-islam-cv-professional.pdf`, the **Professional** entry of the navbar's CV menu.
+
+The **Academic** entry (European-style, A4) is `public/istiak-islam-cv-academic.pdf`. Its LaTeX
+source is kept outside this repository; to update it, rebuild it there and replace that PDF.
+The old `/istiak-islam-resume.pdf` link redirects to the Professional CV (`next.config.ts`).
 It needs a TeX install (`brew install --cask mactex-no-gui`, then open a new terminal); without one,
 upload `cv/` to [overleaf.com](https://overleaf.com). If it fails, the error names a line,
 usually an unescaped `%`, `$`, `&` or `#` (write `\%`, `\$`, `\&`, `\#`).
