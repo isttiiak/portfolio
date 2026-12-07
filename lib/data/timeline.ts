@@ -11,6 +11,17 @@ export interface TimelineItem {
 
 export const timeline: TimelineItem[] = [
   {
+    period: "Jun–Nov 2026",
+    title: "Junior Full Stack Engineer",
+    place: "KodeVite, Dhaka · full-time",
+    accent: true,
+    link: { href: "https://www.kodevite.com", label: "kodevite.com" },
+    points: [
+      "Development team building web applications with React, Next.js, Node.js and PostgreSQL",
+      "Worked with the Data Analytics team on data visualisations in Python (pandas) and Tableau",
+    ],
+  },
+  {
     period: "Feb–Jul 2026",
     title: "Certification in Data Science (ITS 507)",
     place: "BRAC University · SICIP, Finance Division, Govt. of Bangladesh",

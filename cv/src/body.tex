@@ -8,7 +8,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{charter}
-\usepackage[margin=0.55in,top=0.5in,bottom=0.55in]{geometry}
+\usepackage[margin=0.55in,top=0.45in,bottom=0.45in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{xcolor}
@@ -27,14 +27,14 @@
 
 % Section heading: bold small caps with a rule
 \titleformat{\section}{\large\bfseries\scshape\color{dark}}{}{0pt}{}[\vspace{-9pt}\rule{\textwidth}{0.6pt}]
-\titlespacing*{\section}{0pt}{11pt}{7pt}
+\titlespacing*{\section}{0pt}{8pt}{6pt}
 
 % Entry: {left bold title}{right date}
 \newcommand{\entry}[2]{\textbf{#1} \hfill {\small #2}\par}
 % Subline: {left italic}{right small}
 \newcommand{\subentry}[2]{\textit{#1} \hfill {\small #2}\par}
 
-\setlist[itemize]{nosep, topsep=2pt, leftmargin=1.15em, itemsep=2pt, label=\textbullet}
+\setlist[itemize]{nosep, topsep=2pt, leftmargin=1.15em, itemsep=1.5pt, label=\textbullet}
 
 \newcommand{\skillrow}[2]{\textbf{#1:} #2\par\vspace{2.5pt}}
 
@@ -54,7 +54,7 @@
 \end{minipage}\hfill
 \begin{minipage}[c]{0.2\textwidth}
   \raggedleft
-  \includegraphics[width=3.0cm]{photo/istiak.jpg}
+  \includegraphics[width=2.7cm]{photo/istiak.jpg}
 \end{minipage}
 \else
 {\Huge\bfseries Istiak Islam}\par\vspace{3pt}
@@ -69,7 +69,8 @@ Dhaka, Bangladesh \;·\; +880 1755 578878 \;·\; \href{mailto:isttiiak@gmail.com
 
 % ============================ SUMMARY ============================
 \section{Summary}
-Computer Science graduate (BRAC University) working across full-stack software engineering and data.
+Computer Science graduate (BRAC University) and former \textbf{Junior Full Stack Engineer} at KodeVite,
+working across full-stack software engineering and data.
 Built and deployed \textbf{three production web applications} (React, TypeScript, Node.js, PostgreSQL, MongoDB)
 and an \textbf{end-to-end machine learning pipeline} (LightGBM, NLP, FastAPI) as capstone of a
 government-backed data science program. Undergraduate thesis applied Bayesian statistics and
@@ -78,10 +79,20 @@ sentiment analysis to e-commerce rating systems. Seeking software engineering an
 % ============================ SKILLS ============================
 \section{Technical Skills}
 \skillrow{Languages}{Python, SQL, TypeScript, JavaScript, Bash}
-\skillrow{Data Science \& ML}{Pandas, NumPy, Scikit-learn, LightGBM, XGBoost, SMOTE, hypothesis testing, Bayesian methods, time series (ARIMA, Prophet), NLP (TF-IDF), Matplotlib, Seaborn, Plotly}
+\skillrow{Data Science \& ML}{Pandas, NumPy, Scikit-learn, LightGBM, XGBoost, SMOTE, hypothesis testing, Bayesian methods, time series (ARIMA, Prophet), NLP (TF-IDF), Matplotlib, Seaborn, Plotly, Tableau}
 \skillrow{Web \& Backend}{React, Next.js, Node.js, Express, FastAPI, REST APIs, Tailwind CSS, TanStack Query, Zustand}
 \skillrow{Databases}{PostgreSQL, MySQL, MongoDB, Supabase, Firebase, SQL query optimization}
 \skillrow{Data Engineering \& DevOps}{Apache Spark, Hadoop, Airflow, Docker, Kubernetes (coursework), Git, CI/CD, Linux, Jupyter, LaTeX}
+
+% ============================ EXPERIENCE ============================
+\section{Experience}
+
+\entry{Junior Full Stack Engineer, KodeVite}{Jun 2026 -- Nov 2026}
+\subentry{Full-time \;·\; \href{https://www.kodevite.com}{kodevite.com}}{Dhaka}
+\begin{itemize}
+  \item Member of the development team building web applications with \textbf{React, Next.js, Node.js and PostgreSQL}
+  \item Worked with the Data Analytics team, building data visualisations with \textbf{Python (pandas) and Tableau}
+\end{itemize}
 
 % ============================ PROJECTS ============================
 \section{Projects}
@@ -93,7 +104,7 @@ sentiment analysis to e-commerce rating systems. Seeking software engineering an
   \item Achieved \textbf{RMSLE 0.465 and MAE \$10.44} with LightGBM, a \textbf{25.5\% improvement} over a Ridge regression baseline; kept the full feature matrix sparse end-to-end for laptop-scale training
   \item Deployed the selected model behind a \textbf{FastAPI} endpoint with an inference-time preprocessing module that exactly mirrors the training pipeline, preventing train/serve skew
 \end{itemize}
-\vspace{5pt}
+\vspace{3pt}
 
 \entry{FinTrack: AI-Powered Personal Finance App}{2025}
 \subentry{React 19, TypeScript, Supabase (PostgreSQL), TanStack, Groq AI \;·\; \href{https://fin-track-eight-blue.vercel.app}{live} \;·\; \href{https://github.com/isttiiak/FinTrack}{GitHub}}{Live in production}
@@ -102,7 +113,7 @@ sentiment analysis to e-commerce rating systems. Seeking software engineering an
   \item Integrated \textbf{10 AI features} via the Groq API (smart categorization, anomaly detection, budget analysis, natural-language chat over user data) with compact pre-aggregated prompts for free-tier costs
   \item Enforced per-user data isolation with PostgreSQL \textbf{Row Level Security}; added CSV import with column-mapping preview, full Excel/CSV export, and soft-delete
 \end{itemize}
-\vspace{5pt}
+\vspace{3pt}
 
 \entry{Bustandeen: Islamic Worship Companion (PWA)}{2025 -- 2026}
 \subentry{React, TypeScript, Express, MongoDB, Firebase Auth \;·\; \href{https://bustandeen.com}{live} \;·\; \href{https://github.com/isttiiak/bustandeen-web-app}{GitHub}}{Live in production}
@@ -111,7 +122,7 @@ sentiment analysis to e-commerce rating systems. Seeking software engineering an
   \item Modelled a worship day that turns at Fajr with the client's tracking day authoritative for every log; optimistic zikr counting flushed in debounced, idempotent batches onto atomic MongoDB writes (\texttt{\$inc})
   \item Shipped \textbf{300+ versioned releases} backed by 220+ test files (Jest, Vitest) and CI gates; AES-256-GCM field encryption for sensitive data and TOTP two-factor auth for admins
 \end{itemize}
-\vspace{5pt}
+\vspace{3pt}
 
 \entry{Undergraduate Thesis: Adaptive Rating System for E-commerce}{2024 -- 2025}
 \subentry{Team of 5 \;·\; Bayesian statistics, sentiment analysis \;·\; \href{https://github.com/isttiiak/e-commerce-extension}{GitHub}}{Supervisor: Prof.\ Farida Chowdhury}
@@ -120,7 +131,7 @@ sentiment analysis to e-commerce rating systems. Seeking software engineering an
   \item Took primary ownership of the rating system: combined \textbf{Bayesian averaging} with exponential time decay for statistically stable ratings, grounded in the literature and benchmarked against real-world rating systems
   \item Built an OpenAI API pipeline for review sentiment in English and Bangla; evaluated the extension in a \textbf{29-participant user study} (chi-square tests, System Usability Scale)
 \end{itemize}
-\vspace{5pt}
+\vspace{3pt}
 
 \entry{Brain Stroke Classification}{2023}
 \subentry{Python, Scikit-learn, SMOTE \;·\; \href{https://github.com/RejwanShafi25/Brain-stroke-analysis-and-classification--CSE422-Project}{GitHub}}{Team of 4, CSE422}
@@ -137,11 +148,11 @@ sentiment analysis to e-commerce rating systems. Seeking software engineering an
 \begin{itemize}
   \item Coursework: Linear Algebra \& Fourier Analysis, Elements of Statistics and Probability, Database Systems, Artificial Intelligence, Discrete Mathematics, Numerical Methods, Data Structures, Algorithms
 \end{itemize}
-\vspace{5pt}
+\vspace{3pt}
 
 \entry{Higher Secondary Certificate (HSC), Notre Dame College}{2018 -- 2020}
 \subentry{Science stream (GPA 5.00 / 5.00)}{Mymensingh}
-\vspace{5pt}
+\vspace{3pt}
 
 \entry{Secondary School Certificate (SSC), Milestone College}{2016 -- 2018}
 \subentry{Science stream (GPA 5.00 / 5.00)}{Uttara, Dhaka}
@@ -155,7 +166,7 @@ sentiment analysis to e-commerce rating systems. Seeking software engineering an
   \item Completed and certified (Certificate No.\ 6000177061, issued Jul 2026, \href{https://drive.google.com/file/d/1-9hrKNT-oQfhBbvyeCV_-EAx9Td_T1Ql/view}{view certificate}); admitted through competitive written exam and interview
   \item Competencies: data wrangling \& EDA, advanced statistical methods, time series \& forecasting, advanced ML (XGBoost, LightGBM), big data (Hadoop, Spark), data pipelines \& workflow automation (Airflow), Ops (Docker, Kubernetes), NLP \& text mining, advanced data visualization
 \end{itemize}
-\vspace{5pt}
+\vspace{3pt}
 
 \begin{itemize}
   \item LFD201: Introduction to Open Source Development, Git, and Linux (The Linux Foundation)

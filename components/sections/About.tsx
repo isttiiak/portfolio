@@ -15,7 +15,10 @@ export function About({ repoCount }: { repoCount: number }) {
             <p>
               I&apos;m a computer science graduate from{" "}
               <span className="text-cream">BRAC University</span>{" "}based in Dhaka, working at the
-              intersection of software engineering and data. I like shipping things end to end: the
+              intersection of software engineering and data. Most recently I worked as a{" "}
+              <span className="text-cream">Junior Full Stack Engineer at KodeVite</span>, building
+              web applications with Next.js, Node.js and PostgreSQL and data visualisations for
+              the analytics team. I like shipping things end to end: the
               React frontend, the API behind it, and the data pipeline underneath.
             </p>
           </SectionReveal>

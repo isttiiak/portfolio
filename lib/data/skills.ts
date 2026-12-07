@@ -32,6 +32,7 @@ export const skillGroups: SkillGroup[] = [
       "XGBoost",
       "Seaborn",
       "Plotly",
+      "Tableau",
       "Hypothesis testing",
       "Bayesian reasoning",
       "Time series (ARIMA, Prophet)",
